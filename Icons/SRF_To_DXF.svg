@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d78c8"/>
+      <stop offset="0.55" stop-color="#123d72"/>
+      <stop offset="1" stop-color="#081b35"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#f8fbff"/>
+      <stop offset="0.48" stop-color="#aebdcb"/>
+      <stop offset="1" stop-color="#64788d"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd45c"/>
+      <stop offset="0.5" stop-color="#ff9d16"/>
+      <stop offset="1" stop-color="#e65b08"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+      <feOffset dx="0" dy="2" result="off"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.35"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="25" fill="#07162b"/>
+  <rect x="7" y="7" width="114" height="114" rx="22" fill="url(#bg)" stroke="#6ab8f1" stroke-width="2"/>
+  <!-- blueprint sheet -->
+  <path d="M16 20 Q16 15 22 15 H70 L84 29 V78 H16 Z" fill="#0b2d56" stroke="#d8efff" stroke-width="3" stroke-linejoin="round" filter="url(#shadow)"/>
+  <path d="M70 15 V29 H84" fill="none" stroke="#d8efff" stroke-width="2.5"/>
+  <path d="M25 42 H60 V66 H25 Z" fill="none" stroke="#76c9ff" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M31 42 V49 H54 V59 H31 V66" fill="none" stroke="#eaf8ff" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M42 43 V65" stroke="#ffb02e" stroke-width="1.7" stroke-dasharray="3 3"/>
+  <!-- DXF sheet -->
+  <path d="M75 41 H105 L115 51 V91 H75 Z" fill="#f7fbff" stroke="#072444" stroke-width="3" stroke-linejoin="round" filter="url(#shadow)"/>
+  <path d="M105 41 V52 H115" fill="none" stroke="#9ab4cc" stroke-width="2"/>
+  <path d="M82 61 H107 M82 67 H102" stroke="#21486b" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M82 77 H104" stroke="#e88714" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- export arrow -->
+  <path d="M47 25 C58 19 70 21 78 30 L84 37" fill="none" stroke="#713c08" stroke-width="9" stroke-linecap="round"/>
+  <path d="M47 23 C58 17 70 19 78 28 L84 35" fill="none" stroke="url(#orange)" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M73 33 L87 38 L82 23" fill="url(#orange)" stroke="#fff0c1" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- nested metal plate -->
+  <path d="M14 88 L62 88 L111 104 L64 117 L14 101 Z" fill="url(#steel)" stroke="#e9f4ff" stroke-width="2" stroke-linejoin="round" filter="url(#shadow)"/>
+  <path d="M27 94 L45 94 L51 98 L45 103 L27 103 L22 99 Z" fill="#203b57" stroke="#f9fcff" stroke-width="1.5"/>
+  <path d="M58 97 L77 97 L84 102 L78 107 L59 107 L53 102 Z" fill="#203b57" stroke="#f9fcff" stroke-width="1.5"/>
+  <path d="M88 103 L100 103 L105 106 L100 110 L88 110 L83 106 Z" fill="#203b57" stroke="#f9fcff" stroke-width="1.3"/>
+  <!-- laser point -->
+  <path d="M98 73 L94 88" stroke="#ff9f1a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M91 87 L97 83 L99 91 Z" fill="url(#orange)"/>
+  <path d="M99 88 L105 85 M98 91 L104 94 M94 88 L90 84" stroke="#ffe49a" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
